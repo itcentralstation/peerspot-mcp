@@ -1,0 +1,13 @@
+{
+  "name": "peerspot",
+  "version": "1.0.0",
+  "description": "Real user reviews, rankings and comparisons of B2B software from PeerSpot, for your AI agent. Read-only, no sign-in or API key.",
+  "author": {
+    "name": "PeerSpot",
+    "email": "support@peerspot.com"
+  },
+  "homepage": "https://www.peerspot.com/public-api-docs#description/introduction",
+  "repository": "https://github.com/itcentralstation/peerspot-mcp",
+  "keywords": ["b2b software", "software reviews", "product comparison", "enterprise software", "vendor evaluation", "peerspot", "mcp"],
+  "logo": "assets/logo.png"
+}
