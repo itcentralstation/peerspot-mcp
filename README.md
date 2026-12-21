@@ -13,7 +13,7 @@ It gives AI assistants read-only access to PeerSpot's published software reviews
 | **URL** | `https://www.peerspot.com/mcp` |
 | **Transport** | Streamable HTTP (stateless) |
 | **Authentication** | None |
-| **Data** | Already-published, PII-free review data. Read-only. |
+| **Data** | Already-published review data. No reviewer contact details. Read-only. |
 | **Registry name** | `com.peerspot/mcp` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.peerspot)) |
 
 ## Tools
@@ -94,3 +94,7 @@ Setup for Claude Desktop, Windsurf, Zed, Cline, Continue and Gemini Enterprise i
 - Documentation: https://www.peerspot.com/public-api-docs#description/introduction
 - PeerSpot: https://www.peerspot.com
 - Support: support@peerspot.com
+
+## License
+
+The files in this repository are licensed under the [MIT License](LICENSE). Use of the PeerSpot MCP server and PeerSpot data is subject to the [PeerSpot Terms of Use](https://www.peerspot.com/tos). "PeerSpot" and the PeerSpot logo are trademarks of PeerSpot Ltd. and are not licensed under the MIT License.
