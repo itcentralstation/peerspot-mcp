@@ -8,6 +8,15 @@
   },
   "homepage": "https://www.peerspot.com/public-api-docs#description/introduction",
   "repository": "https://github.com/itcentralstation/peerspot-mcp",
-  "keywords": ["b2b software", "software reviews", "product comparison", "enterprise software", "vendor evaluation", "peerspot", "mcp"],
+  "license": "MIT",
+  "keywords": [
+    "b2b software",
+    "software reviews",
+    "product comparison",
+    "enterprise software",
+    "vendor evaluation",
+    "peerspot",
+    "mcp"
+  ],
   "logo": "assets/logo.png"
 }
